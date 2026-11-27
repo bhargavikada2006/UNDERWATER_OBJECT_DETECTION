@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Temporary downloads
+*.part
+*.tmp
+
+# Project backup archives
+*.zip
+
+# Uploaded user content
+backend/storage/uploads/
+
+# Cache and generated files
+.cache/
+cache/
+dist/
+build/
+
+# Generated processed images
+backend/storage/processed/

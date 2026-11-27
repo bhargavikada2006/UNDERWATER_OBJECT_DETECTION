@@ -1,0 +1,8 @@
+# Ultralytics YOLOv8 Underwater Waste & Debris Dataset Configuration
+# Sourced from ninditya/aquasense-waste-detection-dataset on Hugging Face
+train: ../../datasets/underwater_waste/images/train
+val: ../../datasets/underwater_waste/images/val
+test: ../../datasets/underwater_waste/images/test
+
+names:
+  0: trash

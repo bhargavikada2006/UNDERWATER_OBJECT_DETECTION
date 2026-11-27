@@ -1,0 +1,91 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@import "leaflet.markercluster/dist/MarkerCluster.css";
+@import "leaflet.markercluster/dist/MarkerCluster.Default.css";
+
+:root {
+  --bg-abyss: #061522;
+  --bg-ocean: #082A40;
+  --accent-blue: #075985;
+  --accent-cyan: #00D5FF;
+  --accent-teal: #00E0B8;
+  --text-primary: #EAF6FF;
+  --text-muted: #9DB7C9;
+  --status-warning: #FFB547;
+  --status-error: #FF5C68;
+  --status-success: #35D07F;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-abyss);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0, 213, 255, 0.12), transparent),
+    radial-gradient(circle at 85% 90%, rgba(0, 224, 184, 0.06), transparent);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(4, 24, 40, 0.56) 0%, rgba(3, 15, 27, 0.72) 100%);
+  border: 1px solid rgba(0, 213, 255, 0.16);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 18px rgba(1, 8, 16, 0.25);
+}
+
+.glass-subtle {
+  background: rgba(4, 22, 36, 0.44);
+  border: 1px solid rgba(0, 213, 255, 0.11);
+}
+
+:root[data-theme='deep-teal'] {
+  --bg-abyss: #041d22;
+  --bg-ocean: #07333b;
+  --accent-cyan: #00E0B8;
+}
+
+:root[data-theme='slate'] {
+  --bg-abyss: #0c1420;
+  --bg-ocean: #162233;
+  --accent-cyan: #38BDF8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html[data-reduced-motion='true'] *,
+html[data-reduced-motion='true'] *::before,
+html[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #061522;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0d3a56;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #075985;
+}

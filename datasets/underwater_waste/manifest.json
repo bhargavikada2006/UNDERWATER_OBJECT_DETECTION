@@ -1,0 +1,13 @@
+{
+  "name": "AquaVision Underwater Waste Dataset",
+  "source_repo": "ninditya/aquasense-waste-detection-dataset",
+  "classes": {
+    "0": "trash"
+  },
+  "splits": {
+    "train": 39,
+    "val": 12,
+    "test": 9
+  },
+  "total_images": 60
+}

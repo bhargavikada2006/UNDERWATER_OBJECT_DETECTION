@@ -1,0 +1,21 @@
+# Ultralytics YOLOv8 Custom Dataset Configuration for Underwater Lost Object Recovery
+# Paths resolve relative to this YAML file directory (backend/training -> <repo>/datasets/lost_objects)
+train: ../../datasets/lost_objects/images/train
+val: ../../datasets/lost_objects/images/val
+test: ../../datasets/lost_objects/images/test
+
+names:
+  0: gold_chain
+  1: silver_chain
+  2: ring
+  3: bracelet
+  4: necklace
+  5: watch
+  6: earrings
+  7: key
+  8: smartphone
+  9: wallet
+  10: sunglasses
+  11: camera
+  12: metal_object
+  13: coin

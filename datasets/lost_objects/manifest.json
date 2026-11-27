@@ -1,0 +1,46 @@
+{
+  "name": "AquaVision Lost Object Recovery Dataset",
+  "sources": {
+    "jewelry": "bzcasper/ai-tool-pool-jewelry-vision",
+    "keys": "regeciovad/key-detection-training-images",
+    "underwater_backdrops": "ninditya/aquasense-waste-detection-dataset + AquaVision backdrops"
+  },
+  "classes": {
+    "0": "gold_chain",
+    "1": "silver_chain",
+    "2": "ring",
+    "3": "bracelet",
+    "4": "necklace",
+    "5": "watch",
+    "6": "earrings",
+    "7": "key",
+    "8": "smartphone",
+    "9": "wallet",
+    "10": "sunglasses",
+    "11": "camera",
+    "12": "metal_object",
+    "13": "coin"
+  },
+  "class_counts": {
+    "gold_chain": 10,
+    "silver_chain": 10,
+    "ring": 10,
+    "bracelet": 10,
+    "necklace": 10,
+    "watch": 10,
+    "earrings": 10,
+    "key": 10,
+    "smartphone": 10,
+    "wallet": 10,
+    "sunglasses": 10,
+    "camera": 10,
+    "metal_object": 10,
+    "coin": 10
+  },
+  "splits": {
+    "train": 84,
+    "val": 28,
+    "test": 28
+  },
+  "total_images": 140
+}
