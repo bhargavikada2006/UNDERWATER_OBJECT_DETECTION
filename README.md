@@ -330,8 +330,6 @@ AquaVision-AI/
 
 ### Prerequisites
 
-Install the following before running the project:
-
 - Python 3.10–3.12
 - Node.js 20+
 - npm
@@ -354,8 +352,6 @@ Replace the placeholders with your actual GitHub repository URL and folder name.
 
 ### 2. Configure Environment Variables
 
-Copy the example environment file and configure the required settings.
-
 ```bash
 cp .env.example .env
 ```
@@ -369,8 +365,6 @@ cd backend
 
 python -m venv venv
 ```
-
-Activate the virtual environment.
 
 **Windows:**
 
@@ -398,7 +392,7 @@ python scripts/download_weights.py
 
 ### 4. Set Up the Frontend
 
-Open a terminal in the project root and run:
+Open a terminal in the project root:
 
 ```bash
 cd frontend
@@ -430,8 +424,6 @@ The startup scripts handle launching the application components according to the
 ## 🧪 Testing
 
 ### Backend Tests
-
-Activate the backend virtual environment and run:
 
 ```bash
 cd backend
@@ -485,20 +477,68 @@ frontend/public/assets/underwater-hero-scene.jpg
 
 ---
 
-## 🌱 Future Enhancements
+## 🚀 Future Enhancements & Development Roadmap
 
-Potential future development directions include:
+AquaVision AI is designed to evolve into a more advanced underwater intelligence platform. The following enhancements are planned for future development.
 
-- Expanded marine species detection models.
-- Improved underwater image restoration.
-- Advanced multi-object tracking.
-- Real-time underwater camera integration.
-- More detailed marine ecosystem analytics.
-- Additional pollution monitoring capabilities.
+### 🗺️ Phase 1 – Advanced AI & Detection
+
+- Expand the marine object detection dataset with additional underwater species.
+- Train and fine-tune custom YOLO models for improved detection accuracy.
+- Improve detection performance in low-light and low-visibility underwater conditions.
+- Introduce advanced object tracking across video frames.
+- Explore segmentation models for more precise object-area measurement.
+
+### 🌊 Phase 2 – Underwater Image Intelligence
+
+- Integrate advanced underwater image restoration models.
+- Improve color correction, visibility, and noise reduction.
+- Explore AI-based image dehazing and super-resolution.
+- Develop enhanced image-quality evaluation metrics.
+- Compare multiple enhancement algorithms automatically.
+
+### ♻️ Phase 3 – Marine Pollution Intelligence
+
+- Expand underwater waste detection capabilities.
+- Develop more detailed marine pollution classification.
+- Introduce pollution severity analysis based on detected waste coverage and distribution.
+- Generate region-wise pollution insights.
+- Improve marine waste monitoring and reporting.
+
+### 📡 Phase 4 – Real-Time Monitoring
+
+- Explore live underwater camera integration.
+- Add webcam and RTSP video-stream processing.
+- Develop real-time object detection and tracking.
+- Introduce live spatial distribution dashboards.
+- Support continuous underwater monitoring.
+
+### 📊 Phase 5 – Advanced Analytics & Reporting
+
+- Develop predictive analytics for marine pollution trends.
+- Introduce interactive geographical and spatial visualizations.
+- Add customizable analytical dashboards.
+- Improve automated report generation.
+- Support long-term detection history and trend analysis.
+
+### ☁️ Phase 6 – Deployment & Scalability
+
+- Deploy the application to a cloud platform.
+- Introduce scalable backend processing.
+- Optimize AI inference for faster execution.
+- Explore containerization using Docker.
+- Improve application security and data management.
+- Develop a responsive mobile-friendly experience.
+
+### 🎯 Long-Term Vision
+
+Transform AquaVision AI into an intelligent underwater monitoring ecosystem that combines computer vision, deep learning, real-time analytics, and marine pollution intelligence to support ocean exploration and environmental conservation.
+
+<sub>Note: These items represent planned enhancements and are not currently implemented features.</sub>
 
 ---
 
-## 🌊 Project Impact
+## 🌱 Project Impact
 
 AquaVision AI demonstrates how artificial intelligence and computer vision can support underwater exploration and marine environmental monitoring.
 
