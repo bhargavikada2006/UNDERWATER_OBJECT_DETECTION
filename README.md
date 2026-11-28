@@ -2,35 +2,31 @@
 <div align="center">
 
 # 🌊 AquaVision AI
-## Underwater Marine Object, Spatial & Pollution Intelligence Platform
+### Underwater Marine Object, Spatial & Pollution Intelligence Platform
 
-**An intelligent full-stack computer vision platform for underwater object detection, image enhancement, video tracking, spatial analysis and marine pollution intelligence.**
+**AI-powered underwater object detection, image enhancement, spatial analysis, and marine pollution intelligence.**
 
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
 
-<img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
+</p>
 
-<img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-Deep_Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLOv8-Object_Detection-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
-
-<br/><br/>
-
-<a href="https://drive.google.com/file/d/1133YYrwkpGffDTeQFqOt-m7VHgcImsGD/view?usp=sharing">
-<img src="https://img.shields.io/badge/▶_WATCH_FULL_PROJECT_DEMO-FF0000?style=for-the-badge&logo=googledrive&logoColor=white" alt="Watch Project Demo"/>
-</a>
-
-<br/>
-
-**Explore the complete AquaVision AI project demonstration.**
+<p>
+  <img src="https://img.shields.io/badge/Testing-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Computer_Vision-AI-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/Marine_Conservation-00A896?style=flat-square" />
+</p>
 
 </div>
 
@@ -43,147 +39,264 @@
 ### 🎥 Watch the Project Demonstration
 
 <a href="https://drive.google.com/file/d/1133YYrwkpGffDTeQFqOt-m7VHgcImsGD/view?usp=sharing">
-<img src="https://img.shields.io/badge/▶_WATCH_PROJECT_DEMO-FF0000?style=for-the-badge&logo=googledrive&logoColor=white"/>
+  <img src="https://img.shields.io/badge/▶_WATCH_FULL_PROJECT_DEMO-FF0000?style=for-the-badge&logo=google-drive&logoColor=white" alt="Watch Full Project Demo"/>
 </a>
+
+<p>Explore the complete AquaVision AI project demonstration.</p>
 
 </div>
 
 ---
 
-## 📌 Project Overview
+## 🌍 About the Project
 
-AquaVision AI is a full-stack underwater computer-vision application built with **React + TypeScript + Tailwind CSS** on the frontend and **FastAPI + SQLAlchemy (SQLite) + PyTorch/Ultralytics YOLOv8 + OpenCV** on the backend.
+**AquaVision AI** is a full-stack underwater computer vision application designed to detect marine objects, analyze underwater environments, enhance underwater images, and identify marine pollution.
 
-Every detection, confidence score, pixel measurement, image-quality index, spatial zone count, waste metric, comparison delta, chart, and report is derived strictly from real model inference and persisted database records—never from fake timers, random percentages, or fabricated detections.
+The platform combines deep learning, computer vision, image processing, spatial analytics, and data visualization to transform underwater images and videos into meaningful insights.
+
+It uses YOLOv8-based object detection and OpenCV-based image and video processing to provide an interactive marine intelligence platform.
+
+### 🎯 Project Objectives
+
+- Detect and classify underwater marine objects.
+- Improve underwater image visibility and quality.
+- Analyze object distribution across spatial regions.
+- Identify and measure supported marine waste detections.
+- Compare original and enhanced underwater images.
+- Process multiple images and underwater videos.
+- Generate analytical reports and export results.
 
 ---
 
-## ✨ Core Capabilities
+## 🚀 Key Features
 
-### 1. 🖼️ Single Image Detection & Interactive Bounding-Box Viewer
-- Real YOLO inference.
-- Normalized and pixel bounding boxes.
-- Pixel areas and relative image coverage.
-- Detection result export.
+### 1. 🐠 Underwater Object Detection
 
-### 2. 🎨 Image Enhancement & Optical Quality Analysis
-- Underwater red-channel recovery.
+- Detects underwater objects using YOLOv8.
+- Displays bounding boxes around detected objects.
+- Provides object class and confidence scores.
+- Calculates normalized and pixel-based bounding-box measurements.
+- Computes object pixel area and relative image coverage.
+- Supports annotated detection results and exports.
+
+### 2. 🖼️ Underwater Image Enhancement
+
+Improves underwater image visibility using image-processing techniques.
+
+**Enhancement techniques:**
+- Red-channel recovery.
 - Gray-world white balance.
-- CLAHE contrast enhancement.
+- CLAHE (Contrast Limited Adaptive Histogram Equalization).
 - Unsharp masking.
-- Before/after perceptual quality metrics.
-- Original vs. Enhanced detection comparison.
 
-### 3. 🎥 Video Detection & Multi-Object Tracking
-- Streaming OpenCV frame processing.
-- Configurable frame stride.
-- Background progress polling.
-- IoU multi-object tracking.
-- H.264 MP4 annotated playback.
-- Timestamped frame scrubbing.
+**Image quality analysis:**
+- Brightness.
+- Contrast.
+- Sharpness.
+- Turbidity and color cast.
+- Noise and haze.
 
-### 4. 🗺️ Underwater Spatial Analysis & Detection Heatmaps
-- Configurable 3×3 and 4×4 spatial grids.
-- Real bounding-box centroid heatmaps.
-- Density and category analysis.
-- Class-specific spatial distribution charts.
+Also supports object detection on original and enhanced images for comparison.
 
-### 5. ♻️ Marine Pollution & Waste Intelligence
-- Real waste detection classification.
-- Total waste coverage measurement.
-- Waste vs. marine-life share.
-- Spatial distribution analysis.
+### 3. 🎞️ Underwater Video Detection
 
-### 6. 🔍 Image Comparison & Change Analysis
-- Dual-image upload.
-- Side-by-side comparison.
-- Interactive comparison slider.
-- Optional structural/ORB alignment preview.
-- Per-class detection deltas.
-- Confidence shifts.
+- Processes uploaded underwater videos using OpenCV.
+- Supports configurable frame-stride processing.
+- Tracks multiple objects using IoU-based matching.
+- Displays annotated video output.
+- Supports background processing and progress polling.
+- Generates H.264 MP4 annotated videos.
+- Provides timestamp-based video navigation.
 
-### 7. 📦 Queued Batch Processing
-- Multi-file drag-and-drop.
-- Duplicate SHA-256 submission protection.
-- Background queue states:
-  - Pending
-  - Processing
-  - Completed
-  - Failed
-  - Cancelled
-- Live polling and retry failed items.
-- Aggregated batch summaries.
+### 4. 🗺️ Spatial Distribution Analysis
 
-### 8. 📊 Real-Data Analytics Dashboard
-- Date, media, class and category filters.
-- KPI cards.
-- Bar, pie, line, histogram and heatmap visualizations.
-- PDF and CSV analytics exports.
+Analyzes the distribution of detected objects across underwater image regions.
 
-### 9. 📚 Persistent History & Smart Object Explorer
-- Searchable and sortable session records.
-- Paginated history.
-- Individual and bulk deletion.
-- Automatic cleanup of unreferenced files.
-- Full Object Explorer across stored detections.
+- Supports 3×3 and 4×4 spatial grids.
+- Generates object-density heatmaps.
+- Calculates bounding-box centroid positions.
+- Displays class-specific and category-specific distributions.
+- Provides charts for spatial analysis.
 
-### 10. 📄 Professional Report & Export Center
-- Multi-section binary PDF reports.
-- JSON and CSV exports.
-- ZIP bundles with annotated media.
-- Reports for image, video, batch, comparison, marine waste and analytics.
+### 5. ♻️ Marine Pollution Analysis
 
-### 11. ⚙️ Model Controls & Settings
-- Live confidence and IoU threshold sliders.
-- Configurable confidence bands.
-- Custom and catalog model switching.
-- GPU/CPU device preference.
-- Model health check and warm-up test.
-- UI motion settings.
+Provides insights into supported underwater waste detections.
+
+- Waste detection and classification.
+- Waste coverage measurement.
+- Waste versus marine-life distribution.
+- Spatial waste distribution.
+- Pollution-related charts and metrics.
+
+Only supported detection classes are included in pollution calculations.
+
+### 6. 🔍 Image Comparison
+
+- Displays two underwater images side by side.
+- Supports comparison slider functionality.
+- Provides optional ORB-based image alignment.
+- Compares object counts and classes.
+- Calculates area differences.
+- Analyzes confidence-score changes.
+
+### 7. 📦 Batch Processing
+
+Process multiple underwater images in one workflow.
+
+- Multi-file upload.
+- Drag-and-drop support.
+- SHA-256 duplicate protection.
+- Background processing queue.
+- Pending, Processing, Completed, Failed, and Cancelled states.
+- Progress polling and retry support.
+- Batch summaries and results.
+
+### 8. 📊 Analytics Dashboard
+
+Provides analytical insights from stored detection records.
+
+**Available analytics:**
+- Key performance indicators.
+- Object-class distribution.
+- Category distribution.
+- Detection trends over time.
+- Confidence histograms.
+- Spatial heatmaps.
+
+Supports filtering by date, media type, class, and category.
+
+Exports analytics in PDF and CSV formats.
+
+### 9. 🕘 Detection History
+
+- Stores detection sessions in the database.
+- Searchable and sortable history.
+- Paginated session records.
+- Session deletion and cleanup.
+- Object Explorer for reviewing detected objects.
+
+### 10. 📄 Report Generation
+
+Generate downloadable reports containing project analysis and detection results.
+
+**Supported formats:**
+- PDF
+- JSON
+- CSV
+- ZIP report bundles
+
+Reports can include annotated media and results from image detection, video detection, batch processing, comparison, pollution analysis, and analytics.
+
+### 11. ⚙️ Settings and Configuration
+
+- Confidence threshold configuration.
+- IoU threshold configuration.
+- Detection bands and custom weights.
+- Model catalog configuration.
+- CPU/GPU preference.
+- Backend health checks.
+- Model warm-up.
+- Motion-processing settings.
 
 ---
 
-## 🧠 Model Scope & Honest Limitations
+## 🧠 AI Models and Detection Classes
 
-### Default Model: `mbari-fathomnet-yolov8x`
+AquaVision AI supports two model configurations.
 
-13 underwater classes:
+### Default Model
 
-`trash`, `eel`, `rov`, `starfish`, `fish`, `crab`, `plant`, `animal_misc`, `shells`, `bird`, `shark`, `jellyfish`, `ray`.
+`mbari-fathomnet-yolov8x`
 
-### Secondary Model: `yolov8m-marine-trash`
+The default model supports 13 classes:
 
-Lightweight underwater marine debris detector using `yolov8m_marine_best.pt`.
+| No. | Detection Class |
+|---|---|
+| 1 | Trash |
+| 2 | Eel |
+| 3 | ROV |
+| 4 | Starfish |
+| 5 | Fish |
+| 6 | Crab |
+| 7 | Plant |
+| 8 | Animal Miscellaneous |
+| 9 | Shells |
+| 10 | Bird |
+| 11 | Shark |
+| 12 | Jellyfish |
+| 13 | Ray |
 
-### Unsupported Classes
-Classes outside the active `.pt` / `.onnx` weights are explicitly displayed as **Not in Weights** in the UI and never fabricated.
+### Secondary Model
 
-### Hardware Support
-- CPU inference when CUDA is unavailable.
-- GPU inference when PyTorch detects CUDA or a CUDA-capable device is configured.
+`yolov8m-marine-trash`
 
-### Current Limitations
-Live RTSP/Webcam streaming is not implemented in this release. Image, batch, comparison and uploaded-video workflows are supported.
+Uses the `yolov8m_marine_best.pt` model weights for marine-trash detection.
+
+**Model Scope:** Detection classes depend on the active model weights. Unsupported classes are reported as *Not in Weights*. Divers, shipwrecks, coral reefs, and surface boats are not assumed to be supported by the default model.
 
 ---
 
-## 🏗️ Project Architecture
+## 🏗️ System Architecture
+
+AquaVision AI follows a full-stack architecture connecting the frontend, backend, AI models, image-processing services, and database.
 
 ```text
-AquaVision AI/
+              ┌────────────────────────────┐
+              │       React Frontend       │
+              │   TypeScript + Tailwind    │
+              └─────────────┬──────────────┘
+                            │
+                            ▼
+              ┌────────────────────────────┐
+              │       FastAPI Backend      │
+              │       REST API Layer       │
+              └─────────────┬──────────────┘
+                            │
+             ┌──────────────┼──────────────┐
+             │              │              │
+             ▼              ▼              ▼
+       ┌──────────┐   ┌───────────┐   ┌──────────┐
+       │ YOLOv8   │   │  OpenCV   │   │Analytics │
+       │Detection │   │Processing │   │ Services │
+       └──────────┘   └───────────┘   └──────────┘
+             │              │              │
+             └──────────────┼──────────────┘
+                            │
+                            ▼
+              ┌────────────────────────────┐
+              │   SQLAlchemy + SQLite      │
+              │   Detection Records        │
+              └────────────────────────────┘
+```
+
+### Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript |
+| Styling | Tailwind CSS |
+| Backend | Python, FastAPI |
+| AI / Deep Learning | PyTorch, Ultralytics YOLOv8 |
+| Computer Vision | OpenCV |
+| Database | SQLite |
+| ORM | SQLAlchemy |
+| Data Visualization | Frontend charts and analytics |
+| Testing | Pytest |
+
+---
+
+## 📁 Project Structure
+
+```text
+AquaVision-AI/
 │
 ├── .env.example
 ├── start.ps1
 ├── start.sh
+│
 ├── datasets/
-│   ├── underwater_waste/
-│   ├── lost_objects/
-│   └── test_samples/
 │
 ├── docs/
-│   ├── API reference
-│   ├── Architecture notes
-│   └── Model evaluation
 │
 ├── backend/
 │   ├── app/
@@ -195,6 +308,7 @@ AquaVision AI/
 │   │
 │   ├── scripts/
 │   │   └── download_weights.py
+│   │
 │   ├── storage/
 │   ├── tests/
 │   ├── weights/
@@ -212,29 +326,22 @@ AquaVision AI/
 
 ---
 
-## 🛠️ Technologies Used
+## 💻 Installation and Setup
 
-| Category | Technologies |
-|---|---|
-| Frontend | React, TypeScript, Tailwind CSS |
-| Backend | Python, FastAPI |
-| Database | SQLite, SQLAlchemy |
-| Deep Learning | PyTorch, YOLOv8 |
-| Computer Vision | OpenCV |
-| Testing | Pytest |
-| Processing | NumPy, image and video processing |
-| Reports | PDF, CSV, JSON, ZIP |
-| Development | Node.js, npm, Git |
+### Prerequisites
 
----
-
-## ⚙️ Prerequisites & Setup
+Install the following before running the project:
 
 - Python 3.10–3.12
 - Node.js 20+
-- pip and venv
-- CPU or NVIDIA CUDA GPU
-- 8+ GB RAM recommended for YOLOv8x
+- npm
+- pip
+- Git
+- Virtual environment support
+
+**Recommended:** 8 GB or more RAM for the YOLOv8x model.
+
+CPU execution is supported when CUDA is unavailable. GPU execution can be used when a compatible GPU is detected and configured.
 
 ### 1. Clone the Repository
 
@@ -243,87 +350,104 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd YOUR_PROJECT_FOLDER
 ```
 
-### 2. Configure Environment (Optional)
+Replace the placeholders with your actual GitHub repository URL and folder name.
+
+### 2. Configure Environment Variables
+
+Copy the example environment file and configure the required settings.
 
 ```bash
 cp .env.example .env
 ```
 
-Customize upload limits, confidence defaults, database URL and CORS origins if required.
+On Windows, you can copy the file manually if needed.
 
-### 3. Install Backend Dependencies
+### 3. Set Up the Backend
 
 ```bash
 cd backend
 
-python -m venv .venv
+python -m venv venv
 ```
 
-Windows PowerShell:
+Activate the virtual environment.
+
+**Windows:**
 
 ```powershell
-.venv\Scripts\Activate.ps1
+venv\Scripts\activate
 ```
 
-Linux/macOS:
+**Linux / macOS:**
 
 ```bash
-source .venv/bin/activate
+source venv/bin/activate
 ```
 
-Install dependencies:
+Install backend dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Download model weights:
+Download the required model weights:
 
 ```bash
 python scripts/download_weights.py
 ```
 
-### 4. Install Frontend Dependencies
+### 4. Set Up the Frontend
+
+Open a terminal in the project root and run:
 
 ```bash
 cd frontend
+
 npm install
 ```
 
 ### 5. Start the Application
 
-**Windows PowerShell – From Repository Root**
+From the project root, use the provided startup script.
+
+**Windows:**
 
 ```powershell
 .\start.ps1
 ```
 
-**Linux/macOS – From Repository Root**
+**Linux / macOS:**
 
 ```bash
 chmod +x start.sh
 ./start.sh
 ```
 
+The startup scripts handle launching the application components according to the project configuration.
+
 ---
 
-## 🧪 Testing & Verification
+## 🧪 Testing
 
-Backend integration, pipeline and security tests:
+### Backend Tests
+
+Activate the backend virtual environment and run:
 
 ```bash
 cd backend
+
 pytest -v
 ```
 
-Frontend lint:
+### Frontend Linting
 
 ```bash
 cd frontend
+
 npm run lint
 ```
 
-Production TypeScript/Vite build:
+### Frontend Production Build
 
 ```bash
 npm run build
@@ -333,55 +457,63 @@ npm run build
 
 ## 🔧 Troubleshooting
 
-**Model Unavailable / Weights Missing**
+| Issue | Possible Solution |
+|---|---|
+| Model weights missing | Run the model download script. |
+| CUDA unavailable | Use CPU execution or configure compatible CUDA support. |
+| PDF export error | Check the Matplotlib version; PDF export requires Matplotlib 3.8 or later. |
+| CORS error | Verify the configured frontend origins in backend settings. |
+| Image processing issue | Verify the uploaded image format and processing dependencies. |
+| Optional hero image missing | Check the expected frontend public assets directory. |
 
-Ensure `backend/scripts/download_weights.py` completed successfully or use the Download Weights option in the Settings/Home page.
+Optional hero image location:
 
-**Binary PDF Export Fails**
-
-Ensure `matplotlib>=3.8.0` is installed from `backend/requirements.txt`.
-
-**CORS Blocked in Browser**
-
-Add the frontend host/port to `AQUAVISION_CORS_ORIGINS`.
-
-**Optional Homepage Hero Background**
-
-Place an underwater photograph at:
-
-`frontend/public/assets/underwater-hero-scene.jpg`
-
-Without it, the Home screen renders the interactive missing-asset fallback card.
+```text
+frontend/public/assets/underwater-hero-scene.jpg
+```
 
 ---
 
-## 🎯 Project Objectives
+## 🔒 Important Implementation Notes
 
-- Improve underwater object detection using deep learning.
-- Support underwater image and video analysis.
-- Identify marine objects and supported waste categories.
-- Provide spatial insights and visual analytics.
-- Generate downloadable reports from real inference results.
-- Maintain transparent and reproducible detection workflows.
+- Detection results are based on the active AI model and its actual inference output.
+- Detection measurements are derived from image dimensions and bounding-box coordinates.
+- Analytics use persisted detection records.
+- Unsupported model classes are not presented as valid detections.
+- Webcam and RTSP-stream detection are not currently implemented.
+- Supported input workflows include image detection, batch processing, image comparison, and uploaded video processing.
+
+---
+
+## 🌱 Future Enhancements
+
+Potential future development directions include:
+
+- Expanded marine species detection models.
+- Improved underwater image restoration.
+- Advanced multi-object tracking.
+- Real-time underwater camera integration.
+- More detailed marine ecosystem analytics.
+- Additional pollution monitoring capabilities.
+
+---
+
+## 🌊 Project Impact
+
+AquaVision AI demonstrates how artificial intelligence and computer vision can support underwater exploration and marine environmental monitoring.
+
+By combining object detection, image enhancement, spatial analysis, and pollution intelligence, the platform provides a unified approach to understanding underwater visual data.
+
+**AI for Ocean Intelligence. Technology for a Better Marine Future.**
 
 ---
 
 <div align="center">
 
-## 🌊 AquaVision AI
+### 🌊 AquaVision AI
 
-**Exploring Underwater Environments Through Artificial Intelligence**
+**Explore • Detect • Analyze • Protect**
 
-Built with React · FastAPI · PyTorch · YOLOv8 · OpenCV
-
-<br/>
-
-<a href="https://drive.google.com/file/d/1133YYrwkpGffDTeQFqOt-m7VHgcImsGD/view?usp=sharing">
-<img src="https://img.shields.io/badge/▶_WATCH_PROJECT_DEMO-FF0000?style=for-the-badge&logo=googledrive&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Designed to make underwater intelligence smarter. 🌊**
+<sub>Built with React, Python, FastAPI, YOLOv8, PyTorch and OpenCV.</sub>
 
 </div>
